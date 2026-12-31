@@ -1,199 +1,135 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en-GB" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#14203c">
-<title>باب الفرح | عبدُ الله وروفيدة</title>
-<meta name="description" content="دعوة عقد قران عبدُ الله وروفيدة">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-50 -50 100 100'%3E%3Cg fill='%23c98b4e'%3E%3Crect x='-32' y='-32' width='64' height='64'/%3E%3Crect x='-32' y='-32' width='64' height='64' transform='rotate(45)'/%3E%3C/g%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Aref+Ruqaa:wght@400;700&family=El+Messiri:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>روفيدة (Website)</title>
+<link rel="preload" as="image" href="images/p2-ee1a89d7270e.png">
+<link rel="stylesheet" href="page2.css">
 <style>
-:root{--ink:#14203c;--ink2:#1f3058;--brass:#c98b4e;--brass-lt:#efc48d;--glow:#ffe3b8;--paper:#fcf2e6;--rose:#a5482f;--swing:2.4s}
-*{box-sizing:border-box;margin:0}
-html{background:var(--paper)}
-body{font-family:"El Messiri",serif;color:var(--ink);line-height:1.8;overflow-x:hidden}
-body.locked{overflow:hidden;height:100dvh}
-button,a.btn{font:inherit;cursor:pointer}
-:focus-visible{outline:3px solid var(--rose);outline-offset:4px}
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { overflow-x: hidden; }
+  .views { display: grid; width: 100%; container-type: inline-size; }
+  .view { grid-area: 1 / 1; width: 100%; --u: calc(100cqw / 1440); }
 
-/* ---------- doors ---------- */
-#gate{position:fixed;inset:0;z-index:10;perspective:1500px;overflow:hidden}
-.leaf{position:absolute;top:0;bottom:0;width:50.05%;background:linear-gradient(160deg,var(--ink2),var(--ink) 60%,#0d162b);transition:transform var(--swing) cubic-bezier(.6,.02,.2,1) .75s,filter var(--swing) .75s;backface-visibility:hidden}
-.leaf.l{left:0;transform-origin:left}
-.leaf.r{right:0;transform-origin:right}
-.leaf svg{position:absolute;inset:clamp(14px,3vmin,34px);width:calc(100% - 2*clamp(14px,3vmin,34px));height:calc(100% - 2*clamp(14px,3vmin,34px));border:2px solid var(--brass);outline:1px solid #c98b4e66;outline-offset:6px}
-.leaf::after{content:"";position:absolute;top:0;bottom:0;width:5px;background:linear-gradient(var(--brass),var(--brass-lt),var(--brass))}
-.leaf.l::after{right:0}.leaf.r::after{left:0}
-.seam{position:absolute;inset:0;left:50%;width:4px;margin-left:-2px;background:#fff6e4;box-shadow:0 0 40px 14px var(--glow),0 0 130px 50px #ffcf8aaa;transform:scaleY(0);opacity:0;transition:transform .7s ease-out .2s,opacity .3s .2s}
-#knock{position:absolute;left:50%;top:50%;width:min(62vw,300px);aspect-ratio:1;transform:translate(-50%,-50%);border:0;background:none;color:var(--ink);padding:0;transition:opacity .5s .45s}
-#knock svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;transition:transform 1s cubic-bezier(.5,0,.2,1);filter:drop-shadow(0 14px 26px #0009)}
-#knock:hover svg{transform:rotate(11deg)}
-#knock .label{position:absolute;inset:0;display:grid;place-content:center;text-align:center;transition:opacity .3s}
-#knock b{font:700 clamp(28px,8vw,38px)/1.35 "Aref Ruqaa",serif}
-#knock small{font-size:16px;color:#5b3413;animation:pulse 2.2s ease-in-out infinite}
-@keyframes pulse{50%{opacity:.5}}
-.open #knock{opacity:0;pointer-events:none}
-.open #knock svg{transform:rotate(135deg) scale(.5)}
-.open #knock .label{opacity:0}
-.open .seam{transform:none;opacity:1;animation:fadeSeam 1s 1.3s forwards}
-@keyframes fadeSeam{to{opacity:0}}
-.open .leaf{filter:brightness(1.35)}
-.open .leaf.l{transform:rotateY(100deg)}
-.open .leaf.r{transform:rotateY(-100deg)}
-.done #gate{visibility:hidden}
+  /* ---------- Page 1: the design is 1440 x 812 and scales with the window width ---------- */
+  .stage { position: relative; width: calc(1440 * var(--u)); height: calc(812 * var(--u)); overflow: hidden; background: #fff; }
+  .bg { position: absolute; inset: 0; overflow: hidden; }
+  .bg img { position: absolute; display: block; }
+  .layer { position: absolute; left: 0; top: 0; overflow: hidden; }
+  .layer img { position: absolute; display: block; pointer-events: none; user-select: none; }
 
-/* ---------- inside ---------- */
-main{position:relative;min-height:100dvh;padding:clamp(170px,27vh,240px) 22px 60px;text-align:center;overflow:hidden;background:radial-gradient(90% 60vh at 50% 0,#ffdca8,transparent),var(--paper);transform:scale(.8);transform-origin:50% 45vh;transition:transform 2.9s cubic-bezier(.3,.1,.15,1) .7s}
-.open main{transform:none}
-.lamp{position:absolute;top:0;width:clamp(44px,11vw,74px);transform-origin:top;animation:sway 6s ease-in-out infinite alternate}
-.lamp:nth-of-type(1){right:7%}.lamp:nth-of-type(2){right:27%;width:clamp(30px,7vw,50px);animation-duration:4.8s}
-.lamp:nth-of-type(3){left:27%;width:clamp(30px,7vw,50px);animation-duration:5.4s}.lamp:nth-of-type(4){left:7%;animation-duration:6.6s}
-@keyframes sway{from{transform:rotate(-2.4deg)}to{transform:rotate(2.4deg)}}
-.col{max-width:620px;margin:auto;position:relative}
-.rise{opacity:0;transform:translateY(34px);transition:opacity 1s,transform 1.1s cubic-bezier(.2,.7,.2,1)}
-.rise.in{opacity:1;transform:none}
-.ayah{font:400 clamp(20px,5.2vw,27px)/2.5 "Amiri Quran",serif}
-.src{font-size:15px;color:#77502b}
-.invite{font-size:clamp(18px,4.6vw,21px);margin-top:44px}
-.names{font:700 clamp(58px,17vw,104px)/1.35 "Aref Ruqaa",serif;color:var(--ink);margin:14px 0 8px}
-.names span{display:block}.names i{font-style:normal;font-weight:400;font-size:.45em;line-height:1.1;color:var(--rose);display:block}
-.fam{display:grid;grid-template-columns:1fr 1fr;margin:34px 0 72px;font-size:clamp(17px,4.4vw,20px)}
-.fam div+div{border-right:1px solid var(--brass)}
-.fam strong{display:block;font-weight:600;font-size:1.15em}
-.day{position:relative;width:min(78vw,330px);aspect-ratio:1;margin:0 auto;display:grid;place-content:center;color:var(--paper)}
-.day svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.day>*:not(svg){position:relative}
-.day b{font:700 72px/1.05 "Aref Ruqaa",serif;color:var(--brass-lt)}
-.day p{font-size:18px;line-height:1.5}
-.place{margin:60px 0 26px;font-size:clamp(23px,6vw,29px);font-weight:600;line-height:1.5}
-.acts{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-block;padding:10px 30px;border:2px solid var(--ink);background:var(--ink);color:var(--paper);text-decoration:none;font-size:18px;transition:background .25s,color .25s}
-.btn:hover,.btn.alt{background:transparent;color:var(--ink)}.btn.alt:hover{background:var(--ink);color:var(--paper)}
-#count{display:grid;grid-template-columns:repeat(4,1fr);margin:64px 0 0;border-block:1px solid var(--brass);padding:18px 0}
-#count b{display:block;font-size:clamp(28px,8vw,42px);line-height:1.3;font-weight:600;font-variant-numeric:tabular-nums}
-#count span{font-size:16px;color:#77502b}
-.bye{margin:54px 0 20px;font-size:20px}
-#again{background:none;border:0;border-bottom:1px solid var(--brass);color:#77502b;font-size:16px;padding:6px 2px}
-canvas{position:fixed;inset:0;z-index:11;pointer-events:none;width:100%;height:100%}
-@media (prefers-reduced-motion:reduce){
- :root{--swing:.01s}.lamp,#knock small{animation:none}main,.rise{transform:none!important;transition:opacity .4s}
- .leaf{transition:none}.open .leaf.l,.open .leaf.r{transform:none}#gate{transition:opacity .5s}.open #gate{opacity:0}
-}
+  /* ---------- Page 2: Canva markup at 1440 wide, scaled to the window ---------- */
+  .p2 { height: calc(1524 * var(--u)); overflow: hidden; }
+  .p2-inner { width: 1440px; transform-origin: 0 0; transform: scale(var(--k, 1)); }
+
+  /* ---------- Hand-off between pages ---------- */
+  #view1 { transform-origin: 46.385% calc(480.23 * var(--u)); transition: opacity .9s ease, transform 1.1s cubic-bezier(.5,0,.2,1), filter 1.1s ease; }
+  #view2 { opacity: 0; transform: scale(1.03); transition: opacity .9s ease .15s, transform 1.2s cubic-bezier(.2,.7,.2,1) .15s; display: none; }
+  .on-page2 #view1 { opacity: 0; transform: scale(1.35); filter: blur(2px); pointer-events: none; }
+  .on-page2 #view2 { opacity: 1; transform: none; }
+  /* While page 1 fades in or out it floats above page 2, out of the page flow, so the page
+     height and scroll position never change mid-fade (scrolling early used to jump) */
+  #view1.floating { position: fixed; left: 0; top: var(--top, 0px); width: 100%; z-index: 2; }
+
+  /* ---------- Envelope ---------- */
+  .envelope { --ease: cubic-bezier(.65,0,.35,1); position: absolute; left: 0; top: 0; cursor: pointer; outline: none;
+              -webkit-tap-highlight-color: transparent; }
+  .env-lift { position: absolute; inset: 0; transition: transform .7s var(--ease), filter .7s var(--ease); }
+  .envelope:hover .env-lift, .envelope:focus-visible .env-lift { transform: translateY(calc(-4 * var(--u))) scale(1.02);
+              filter: drop-shadow(0 calc(10 * var(--u)) calc(14 * var(--u)) rgba(40,55,35,.28)); }
+  .env-lift img { position: absolute; display: block; user-select: none; pointer-events: none; }
+  .env-back { position: absolute; inset: 1.5% 0.8% 1% 0.8%; border-radius: calc(4 * var(--u));
+              background: linear-gradient(#d9d0bf, #ece5d8 55%, #f3eee4); z-index: 0; }
+  .env-body { inset: 0; width: 100%; height: 100%; z-index: 3; clip-path: polygon(0% 0%, 3% 8%, 45% 59%, 47.5% 61.8%, 50% 62.6%, 52.5% 61.8%, 55% 59%, 97% 8%, 100% 0%, 100% 100%, 0% 100%); }
+  .env-flap { position: absolute; inset: 0; z-index: 4; transform-origin: 50% 0; transform-style: preserve-3d;
+              transform: perspective(calc(700 * var(--u))) rotateX(0deg);
+              transition: transform .8s var(--ease) .3s, z-index 0s .7s; }
+  .flap-front, .flap-back { position: absolute; inset: 0; width: 100%; height: 100%; backface-visibility: hidden; }
+  .flap-front { clip-path: polygon(-1% -1%, 101% -1%, 97% 8%, 55% 59%, 52.5% 61.8%, 50% 62.6%, 47.5% 61.8%, 45% 59%, 3% 8%); }
+  .flap-back { clip-path: polygon(-1% 101%, 101% 101%, 97% 92%, 55% 41%, 52.5% 38.2%, 50% 37.4%, 47.5% 38.2%, 45% 41%, 3% 92%); transform: rotateX(180deg); background: linear-gradient(#f1ebdf, #ddd3c1); }
+  .env-seal { z-index: 5; transition: transform .5s var(--ease) .6s, opacity .4s ease .65s; }
+  .envelope.open { pointer-events: none; }
+  .envelope.open .env-seal { transform: translateY(calc(-26 * var(--u))) rotate(-18deg) scale(1.25); opacity: 0;
+              transition: transform .55s var(--ease), opacity .45s ease .1s; }
+  .envelope.open .env-flap { transform: perspective(calc(700 * var(--u))) rotateX(180deg); z-index: 1; }
+  .envelope.open .env-lift { transform: translateY(calc(8 * var(--u))) scale(1.03); }
+
+  @media (prefers-reduced-motion: reduce) {
+    .envelope *, #view1, #view2 { transition-duration: .01s !important; transition-delay: 0s !important; }
+  }
 </style>
-<noscript><style>#gate{display:none}main{transform:none}.rise{opacity:1;transform:none}</style></noscript>
 </head>
-<body class="locked">
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <pattern id="khatam" width="104" height="104" patternUnits="userSpaceOnUse" x="-52">
-      <g fill="none" stroke="#c98b4e" stroke-width="2.4">
-        <g transform="translate(52 52)">
-          <rect x="-36.8" y="-36.8" width="73.6" height="73.6"/>
-          <rect x="-36.8" y="-36.8" width="73.6" height="73.6" transform="rotate(45)"/>
-          <circle r="11" fill="#c98b4e" stroke="none"/><circle r="19" stroke-width="1.2"/>
-        </g>
-      </g>
-    </pattern>
-    <symbol id="lamp" viewBox="0 0 80 220" overflow="visible">
-      <path d="M40-60V92" stroke="#77502b" stroke-width="2"/>
-      <circle cx="40" cy="97" r="6" fill="none" stroke="#c98b4e" stroke-width="3"/>
-      <path d="M22 122 40 103l18 19z" fill="#14203c"/>
-      <path d="M22 122H58L70 150 56 190H24L10 150z" fill="#ffcf83" stroke="#14203c" stroke-width="4" stroke-linejoin="round"/>
-      <path d="M40 122V190M10 150H70M31 122 27 150 33 190M49 122 53 150 47 190" fill="none" stroke="#14203c" stroke-width="2"/>
-      <path d="M22 190H58L52 200H28z" fill="#14203c"/><path d="M40 200v16" stroke="#c98b4e" stroke-width="3"/>
-    </symbol>
-  </defs>
-</svg>
-
-<main id="inside" inert>
-  <svg class="lamp" viewBox="0 0 80 220" aria-hidden="true"><use href="#lamp"/></svg>
-  <svg class="lamp" viewBox="0 0 80 220" aria-hidden="true"><use href="#lamp"/></svg>
-  <svg class="lamp" viewBox="0 0 80 220" aria-hidden="true"><use href="#lamp"/></svg>
-  <svg class="lamp" viewBox="0 0 80 220" aria-hidden="true"><use href="#lamp"/></svg>
-  <div class="col">
-    <p class="ayah rise">وَمِنْ ءَايَٰتِهِۦٓ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًۭا لِّتَسْكُنُوٓا۟ إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةًۭ وَرَحْمَةً</p>
-    <p class="src rise">سورة الروم، ٢١</p>
-    <p class="invite rise">بقلوب يملؤها الفرح، ندعوكم لتشهدوا معنا عقد قران</p>
-    <h1 class="names rise"><span>عبدُ الله</span><i>و</i><span>روفيدة</span></h1>
-    <div class="fam rise">
-      <div>عائلة المهندس<strong>أحمد فؤاد</strong></div>
-      <div>عائلة الأستاذ<strong>سعيد فتوح</strong></div>
-    </div>
-    <div class="day rise">
-      <svg viewBox="-100 -100 200 200" aria-hidden="true"><g fill="#14203c"><rect x="-70" y="-70" width="140" height="140"/><rect x="-70" y="-70" width="140" height="140" transform="rotate(45)"/></g><g fill="none" stroke="#c98b4e" stroke-width="1.2"><rect x="-64" y="-64" width="128" height="128"/><rect x="-64" y="-64" width="128" height="128" transform="rotate(45)"/></g></svg>
-      <p>السبت</p><b>٣٠</b><p>يناير</p><p>الرابعة عصرا</p>
-    </div>
-    <p class="place rise">المسجد الجامع بمدينتي</p>
-    <div class="acts rise">
-      <a class="btn" href="https://maps.app.goo.gl/3UGqXVba54NGwL457" target="_blank" rel="noopener">افتح الخريطة</a>
-      <a class="btn alt" href="invite.ics" download>أضف إلى التقويم</a>
-    </div>
-    <div id="count" class="rise" role="timer" aria-label="الوقت المتبقي">
-      <div><b data-u="d">٠</b><span>يوم</span></div><div><b data-u="h">٠</b><span>ساعة</span></div>
-      <div><b data-u="m">٠</b><span>دقيقة</span></div><div><b data-u="s">٠</b><span>ثانية</span></div>
-    </div>
-    <p class="bye rise">وجودكم يكمل فرحتنا</p>
-    <button id="again" class="rise">أغلق الباب وافتحه من جديد</button>
-  </div>
-</main>
-
-<div id="gate">
-  <div class="leaf l"><svg aria-hidden="true"><rect width="100%" height="100%" fill="url(#khatam)"/></svg></div>
-  <div class="leaf r"><svg aria-hidden="true"><rect width="100%" height="100%" fill="url(#khatam)"/></svg></div>
-  <div class="seam"></div>
-  <button id="knock">
-    <svg viewBox="-100 -100 200 200" aria-hidden="true"><g fill="#efc48d"><rect x="-70" y="-70" width="140" height="140"/><rect x="-70" y="-70" width="140" height="140" transform="rotate(45)"/></g><g fill="none" stroke="#14203c" stroke-width="1.6"><rect x="-63" y="-63" width="126" height="126"/><rect x="-63" y="-63" width="126" height="126" transform="rotate(45)"/></g></svg>
-    <span class="label"><b>باب الفرح</b><small>المس لتفتح الباب</small></span>
-  </button>
+<body>
+<div class="views">
+  <main class="view" id="view1">
+    <section class="stage">
+      <div class="bg"><img src="images/p1-layer-6.png" alt="" draggable="false" style="width:calc(1440 * var(--u));height:calc(1799.36 * var(--u));left:calc(-1.13687e-13 * var(--u));top:calc(-493.679 * var(--u))"></div>
+      <div class="layer" style="width:calc(255.032 * var(--u));height:calc(327.743 * var(--u));transform:translate(calc(482.604 * var(--u)),calc(242.128 * var(--u))) rotate(0deg)"><img src="images/p1-layer-1.png" alt="" draggable="false" style="width:calc(255.032 * var(--u));height:calc(327.743 * var(--u));left:calc(0 * var(--u));top:calc(0 * var(--u))"></div>
+      <div class="layer" style="width:calc(145.123 * var(--u));height:calc(195.738 * var(--u));transform:translate(calc(460.362 * var(--u)),calc(308.131 * var(--u))) rotate(-33.0385deg)"><img src="images/p1-layer-2.png" alt="" draggable="false" style="width:calc(145.123 * var(--u));height:calc(195.738 * var(--u));left:calc(0 * var(--u));top:calc(0 * var(--u))"></div>
+      <div class="layer" style="width:calc(135.371 * var(--u));height:calc(183.717 * var(--u));transform:translate(calc(545.78 * var(--u)),calc(279.724 * var(--u))) rotate(0deg)"><img src="images/p1-layer-3.png" alt="" draggable="false" style="width:calc(135.371 * var(--u));height:calc(203.056 * var(--u));left:calc(-1.42109e-14 * var(--u));top:calc(-19.3387 * var(--u))"></div>
+      <div class="envelope" role="button" tabindex="0" aria-label="Open the invitation"
+           style="width:calc(218.003 * var(--u));height:calc(147.937 * var(--u));transform:translate(calc(558.947 * var(--u)),calc(406.262 * var(--u)))">
+        <div class="env-lift">
+          <div class="env-back"></div>
+          <img class="env-body" src="images/p1-layer-4.png" alt="" draggable="false">
+          <div class="env-flap">
+            <img class="flap-front" src="images/p1-layer-4.png" alt="" draggable="false">
+            <div class="flap-back"></div>
+          </div>
+          <img class="env-seal" src="images/p1-layer-5.png" alt="" draggable="false"
+               style="width:calc(44.8269 * var(--u));height:calc(56.0137 * var(--u));left:calc(88.163 * var(--u));top:calc(57.179 * var(--u))">
+        </div>
+      </div>
+      <div class="layer" style="width:calc(89.6868 * var(--u));height:calc(120.967 * var(--u));transform:translate(calc(636.306 * var(--u)),calc(244.267 * var(--u))) rotate(109.72deg)"><img src="images/p1-layer-2.png" alt="" draggable="false" style="width:calc(89.6868 * var(--u));height:calc(120.967 * var(--u));left:calc(0 * var(--u));top:calc(0 * var(--u))"></div>
+    </section>
+  </main>
+  <main class="view" id="view2" aria-hidden="true">
+    <div class="p2"><div class="p2-inner">
+<section id="PBydzQzzMdBrZsZX" class="rGeu6w" data-scroll-ready="true" style="background-color: rgb(255, 255, 255);"><div><div class="onhyOQ" style="width: 1440px; height: 1524px; align-items: center;"><div class="twbtjQ"><div class="GDnEHQ" style="width: 1440px; height: 1524px; background-color: rgb(255, 255, 255);"><div class="o2Yl2g"><div class="_mXnjA" lang="en-GB" style="width: 1440px; height: 1524px;"><div class="_6t4CHA"><div class="a26Xuw"><div class="fbzKiw" style="background: rgb(255, 255, 255);"></div><div class="PcHy7w"><div class="uk_25A Ty61NA"><div class="H5qArQ"><div class="Izwocg" style="width: 1682.32px; height: 2102.15px; transform: translate(-121.162px, -578.155px) rotate(0deg);"><img class="_7_i_XA" draggable="false" src="images/p2-be427684829f.png"></div></div></div></div></div></div><div class="WyoGFw" style="position: absolute; top: 144px; left: 144px; width: 1152px; height: 1236px;"></div><div id="LBPSX8CrbQ7rh5Gw" class="DF_utQ _0xkaeQ" style="width: 530.844px; height: 141.819px; transform: translate(454.501px, 715.731px);"><div class="Zp7NQw"><div class="a26Xuw"><div class="PcHy7w"><div class="uk_25A Ty61NA"><div class="H5qArQ"><div class="Izwocg" style="width: 540.647px; height: 689.07px; transform: translate(-4.90164px, -507.291px) rotate(0deg);"><img class="_7_i_XA" draggable="false" src="images/p2-ee1a89d7270e.png"></div></div></div></div></div><div style="position: absolute; top: 0px; left: 0px; transform-origin: 0px 0px; height: 141.819px; width: 530.844px; pointer-events: none; transform: scale(1);"></div></div></div><div id="LBzl4f0Bm0BY2CPb" class="DF_utQ _0xkaeQ" style="width: 530.998px; height: 669.656px; transform: translate(454.501px, 51.8394px);"><div class="Zp7NQw"><div class="a26Xuw"><div class="PcHy7w"><div class="uk_25A Ty61NA"><div class="H5qArQ"><div class="Izwocg" style="width: 540.804px; height: 689.27px; transform: translate(-4.90306px, 1.7053e-13px) rotate(0deg);"><img class="_7_i_XA" draggable="false" src="images/p2-ee1a89d7270e.png"></div></div></div></div></div><div style="position: absolute; top: 0px; left: 0px; transform-origin: 0px 0px; height: 669.656px; width: 530.998px; pointer-events: none; transform: scale(1);"></div></div></div><div id="LBjqdYtS3xlTZrv6" class="DF_utQ _0xkaeQ" style="width: 166.392px; height: 225.818px; transform: translate(641.254px, 534.738px); opacity: 0.39;"><div class="Zp7NQw"><div class="a26Xuw"><div class="PcHy7w"><div class="uk_25A Ty61NA"><div class="H5qArQ"><div class="Izwocg" style="width: 166.392px; height: 249.589px; transform: translate(-1.42109e-14px, -23.7704px) rotate(0deg);"><img class="_7_i_XA" draggable="false" src="images/p2-d5ea6f0c9ff0.png"></div></div></div></div></div><div style="position: absolute; top: 0px; left: 0px; transform-origin: 0px 0px; height: 225.818px; width: 166.392px; pointer-events: none; transform: scale(1);"></div></div></div><div id="LB1y9V3gDbmrgM2t" class="DF_utQ _0xkaeQ" style="width: 320.818px; height: 106.939px; transform: translate(555.574px, 612.297px);"><div class="Zp7NQw"><div class="a26Xuw"><div class="PcHy7w"><div class="uk_25A Ty61NA"><div class="H5qArQ"><div class="Izwocg" style="width: 320.818px; height: 106.939px; transform: translate(0px, -7.10543e-15px) rotate(0deg);"><img class="_7_i_XA" draggable="false" src="images/p2-e3ed0a849e5e.png"></div></div></div></div></div><div style="position: absolute; top: 0px; left: 0px; transform-origin: 0px 0px; height: 106.939px; width: 320.818px; pointer-events: none; transform: scale(1);"></div></div></div><div id="LBJ2x4YVGSKKT1Xv" class="DF_utQ _0xkaeQ" style="width: 244.422px; height: 139.986px; transform: translate(592.031px, 500.982px);"><div class="Zp7NQw"><div class="a26Xuw"><div class="PcHy7w"><div class="uk_25A Ty61NA"><div class="H5qArQ"><div class="Izwocg" style="width: 244.422px; height: 139.986px; transform: translate(0px, -2.84217e-14px) rotate(0deg);"><img class="_7_i_XA" draggable="false" src="images/p2-49c6a653cc28.png"></div></div></div></div></div><div style="position: absolute; top: 0px; left: 0px; transform-origin: 0px 0px; height: 139.986px; width: 244.422px; pointer-events: none; transform: scale(1);"></div></div></div><div id="LBH2ycG4GXqkdR57" class="DF_utQ _0xkaeQ" style="width: 39.2614px; height: 68.5933px; transform: translate(691.738px, 597.173px); opacity: 0.53;"><div class="Zp7NQw"><div class="a26Xuw"><div class="PcHy7w"><div class="uk_25A Ty61NA"><div class="H5qArQ"><div class="Izwocg" style="width: 205.78px; height: 68.5933px; transform: translate(-121.731px, 0px) rotate(0deg);"><img class="_7_i_XA" draggable="false" src="images/p2-3da4fe0d924c.png"></div></div></div></div></div><div style="position: absolute; top: 0px; left: 0px; transform-origin: 0px 0px; height: 68.5933px; width: 39.2614px; pointer-events: none; transform: scale(1);"></div></div></div><div id="LBTGmS350bhGC8xd" class="DF_utQ _0xkaeQ" style="width: 60.4063px; height: 86.8066px; transform: translate(739.077px, 736.949px);"><div class="Zp7NQw"><div class="a26Xuw"><div class="PcHy7w"><div class="uk_25A Ty61NA"><div class="H5qArQ"><div class="Izwocg" style="width: 260.42px; height: 86.8066px; transform: translate(-2.38467px, 1.42109e-14px) rotate(0deg);"><img class="_7_i_XA" draggable="false" src="images/p2-0b01fc8596f8.png"></div></div></div></div></div><div style="position: absolute; top: 0px; left: 0px; transform-origin: 0px 0px; height: 86.8066px; width: 60.4063px; pointer-events: none; transform: scale(1);"></div></div></div><div id="LB108DWCz9rDCMtY" class="DF_utQ Vs1PDQ" style="width: 31.5784px; height: 1px; transform: translate(720.64px, 779.852px) rotate(-90deg);"><div class="V7MmMA" style="transform: scale(1);"><svg class="Fe_H_Q" style="stroke: rgb(151, 156, 124); fill: rgb(151, 156, 124);"><path d="M-5.684341886080802e-14,0.5L31.578352575370047,0.5" stroke-linecap="butt" stroke-width="1" fill="none" pointer-events="auto" opacity="0" class="_682gpw" style="touch-action: pan-x pan-y pinch-zoom;"></path><g><path d="M-5.684341886080802e-14,0.5L31.578352575370047,0.5" stroke-linecap="butt" stroke-width="1" fill="none" pointer-events="none"></path></g></svg></div></div><div id="LBxQ8TlVWYG6jgff" class="DF_utQ Vs1PDQ" style="width: 31.5784px; height: 1px; transform: translate(672.933px, 779.852px) rotate(-90deg);"><div class="V7MmMA" style="transform: scale(1);"><svg class="Fe_H_Q" style="stroke: rgb(151, 156, 124); fill: rgb(151, 156, 124);"><path d="M-5.684341886080802e-14,0.5L31.578352575370047,0.5" stroke-linecap="butt" stroke-width="1" fill="none" pointer-events="auto" opacity="0" class="_682gpw" style="touch-action: pan-x pan-y pinch-zoom;"></path><g><path d="M-5.684341886080802e-14,0.5L31.578352575370047,0.5" stroke-linecap="butt" stroke-width="1" fill="none" pointer-events="none"></path></g></svg></div></div><div id="LBzdThbKqMxvtClK" class="DF_utQ _0xkaeQ" style="width: 15.8791px; height: 21.5983px; transform: translate(707.486px, 769.553px);"><div class="aF9o6Q _0yZ6Qg" style="writing-mode: horizontal-tb; width: 32.1172px; height: 43.6849px; transform: scale(0.494412, 0.494412); transform-origin: 0px 0px;"><div style="transform: translate(0px, -3.65756px);"><div class="pwmASw"><div><div lang="en-GB" class="U7wOwg _4yVEVg WYxUJw _L161A"><p class="jjH63Q q2bf_g OB1L_g _2gTdLQ YfBsjA" style="font-family: YAFdJjTk5UU_0, auto; --_mCPDQ: 36.5756px; color: rgb(99, 96, 79); line-height: 51px; letter-spacing: 0em; --j803BQ: 0; text-transform: none; --IW2fEA: 0px; --FaqN6Q: none; list-style-type: none;"><span class="aJVfog" style="font-size: 1em; font-weight: 400; font-style: normal; color: rgb(99, 96, 79); font-kerning: normal; text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial;">٣٠</span></p></div></div></div></div></div></div><div id="LBkD2cLRG9Cw6L02" class="DF_utQ _0xkaeQ" style="width: 29.4407px; height: 21.5983px; transform: translate(640.517px, 769.553px);"><div class="aF9o6Q _0yZ6Qg" style="writing-mode: horizontal-tb; width: 59.5469px; height: 43.6849px; transform: scale(0.494412, 0.494412); transform-origin: 0px 0px;"><div style="transform: translate(0px, -3.65756px);"><div class="pwmASw"><div><div lang="en-GB" class="U7wOwg _4yVEVg WYxUJw _L161A"><p class="jjH63Q q2bf_g OB1L_g _2gTdLQ YfBsjA" style="font-family: YAFdJjTk5UU_0, auto; --_mCPDQ: 36.5756px; color: rgb(100, 106, 73); line-height: 51px; letter-spacing: 0em; --j803BQ: 0; text-transform: none; --IW2fEA: 0px; --FaqN6Q: none; list-style-type: none;"><span class="aJVfog" style="font-size: 1em; font-weight: 400; font-style: normal; color: rgb(100, 106, 73); font-kerning: normal; text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial;">يناير</span></p></div></div></div></div></div></div><div id="LBqHwwqc8lkQFzxM" class="DF_utQ _0xkaeQ" style="width: 102.757px; height: 21.5983px; transform: translate(664.048px, 802.569px);"><div class="aF9o6Q _0yZ6Qg" style="writing-mode: horizontal-tb; width: 207.836px; height: 43.6849px; transform: scale(0.494412, 0.494412); transform-origin: 0px 0px;"><div style="transform: translate(0px, -3.65756px);"><div class="pwmASw"><div><div lang="en-GB" class="U7wOwg _4yVEVg WYxUJw _L161A"><p class="jjH63Q q2bf_g OB1L_g _2gTdLQ YfBsjA" style="font-family: YAFdJjTk5UU_0, auto; --_mCPDQ: 36.5756px; color: rgb(100, 106, 73); line-height: 51px; letter-spacing: 0em; --j803BQ: 0; text-transform: none; --IW2fEA: 0px; --FaqN6Q: none; list-style-type: none;"><span class="aJVfog" style="font-size: 1em; font-weight: 400; font-style: normal; color: rgb(100, 106, 73); font-kerning: normal; text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial;">الساعة ٤ عصرًا</span></p></div></div></div></div></div></div><div id="LBsRcHXHKhJSRcVT" class="DF_utQ _0xkaeQ" style="width: 230.43px; height: 86.7059px; transform: translate(604.785px, 218.825px);"><div class="Zp7NQw"><div class="a26Xuw"><div class="PcHy7w"><div class="uk_25A Ty61NA"><div class="H5qArQ"><div class="Izwocg" style="width: 420.392px; height: 86.7059px; transform: translate(-95.7791px, -2.84217e-14px) rotate(0deg);"><img class="_7_i_XA" draggable="false" src="images/p2-1ae28b80e45d.png"></div></div></div></div></div><div style="position: absolute; top: 0px; left: 0px; transform-origin: 0px 0px; height: 86.7059px; width: 230.43px; pointer-events: none; transform: scale(1);"><div class="TRWryw" style="clip-path: path(&quot;M 0 0 L 0 86.7059 L 230.43 86.7059 L 230.43 0 L 0 0&quot;);"></div></div></div></div><div id="LBLYPN2swgt2sdnk" class="DF_utQ _0xkaeQ" style="width: 190.772px; height: 34.3333px; transform: translate(624.614px, 184.492px);"><div class="Zp7NQw"><div class="a26Xuw"><div class="PcHy7w"><div class="uk_25A Ty61NA"><div class="H5qArQ"><div class="Izwocg" style="width: 317.271px; height: 159.627px; transform: translate(-66.2609px, 0px) rotate(0deg);"><img class="_7_i_XA" draggable="false" src="images/p2-efebdc7762ba.png"></div></div></div></div></div><div style="position: absolute; top: 0px; left: 0px; transform-origin: 0px 0px; height: 34.3333px; width: 190.772px; pointer-events: none; transform: scale(1);"><div class="TRWryw" style="clip-path: path(&quot;M 0 0 L 0 34.3333 L 190.772 34.3333 L 190.772 0 L 0 0&quot;);"></div></div></div></div><div id="LBzNfpbJ6y2rVRJg" class="DF_utQ _0xkaeQ" style="width: 82.7703px; height: 27.3693px; transform: translate(683.066px, 325.462px);"><div class="aF9o6Q _0yZ6Qg" style="writing-mode: horizontal-tb; width: 168.347px; height: 55.6667px; transform: scale(0.491665, 0.491665); transform-origin: 0px 0px;"><div style="transform: translate(0px, -4.66667px);"><div class="pwmASw"><div><div lang="en-GB" class="U7wOwg _4yVEVg WYxUJw _L161A"><p class="jjH63Q q2bf_g OB1L_g _2gTdLQ YfBsjA" style="font-family: YAGLszSchGc_0, auto; --_mCPDQ: 46.6667px; color: rgb(151, 156, 124); line-height: 65px; letter-spacing: 0em; --j803BQ: 0; text-transform: none; --IW2fEA: 0px; --FaqN6Q: none; list-style-type: none;"><span class="aJVfog" style="font-size: 1em; font-weight: 700; font-style: normal; color: rgb(151, 156, 124); font-kerning: normal; text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial;">تتـشـــــــــــــرف</span><span class="aJVfog _8wABsA" style="font-size: 1em; font-weight: 700; font-style: normal; color: rgb(151, 156, 124); font-kerning: normal; text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial;">  </span></p></div></div></div></div></div></div><div id="LBLwMnTd69FN0rSc" class="DF_utQ _0xkaeQ" style="width: 103.08px; height: 48.8437px; transform: translate(773.312px, 379.921px);"><div class="aF9o6Q _0yZ6Qg" style="writing-mode: horizontal-tb; width: 254.656px; height: 120.667px; transform: scale(0.404782, 0.404782); transform-origin: 0px 0px;"><div style="transform: translate(0px, -4.66667px);"><div class="pwmASw"><div><div lang="en-GB" class="U7wOwg _4yVEVg WYxUJw _L161A"><p class="jjH63Q q2bf_g OB1L_g _2gTdLQ YfBsjA" style="font-family: YAEWgjWFb1M_0, auto; --_mCPDQ: 46.6667px; color: rgb(100, 106, 69); line-height: 65px; letter-spacing: 0em; --j803BQ: 0; text-transform: none; --IW2fEA: 0px; --FaqN6Q: none; list-style-type: none;"><span class="aJVfog" style="font-size: 1em; font-weight: 700; font-style: normal; color: rgb(100, 106, 69); font-kerning: normal; text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial;">عائـــلة المهنـدس</span></p><p class="jjH63Q q2bf_g OB1L_g _2gTdLQ" style="font-family: YAEWgjWFb1M_0, auto; --_mCPDQ: 46.6667px; color: rgb(100, 106, 69); line-height: 65px; letter-spacing: 0em; --j803BQ: 0; text-transform: none; --IW2fEA: 0px; --FaqN6Q: none; list-style-type: none;"><span class="aJVfog _8wABsA" style="font-size: 1em; font-weight: 700; font-style: normal; color: rgb(100, 106, 69); font-kerning: normal; text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial;"> </span><span class="aJVfog" style="font-size: 1em; font-weight: 700; font-style: normal; color: rgb(100, 106, 69); font-kerning: normal; text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial;">أحمـد فـــؤاد</span><span class="aJVfog _8wABsA" style="font-size: 1em; font-weight: 700; font-style: normal; color: rgb(100, 106, 69); font-kerning: normal; text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial;"> </span></p></div></div></div></div></div></div><div id="LB1mLPW6k7GLHHfD" class="DF_utQ _0xkaeQ" style="width: 282.995px; height: 27.3693px; transform: translate(586.97px, 457.39px);"><div class="aF9o6Q _0yZ6Qg" style="writing-mode: horizontal-tb; width: 575.585px; height: 55.6667px; transform: scale(0.491665, 0.491665); transform-origin: 0px 0px;"><div style="transform: translate(0px, -4.66667px);"><div class="pwmASw"><div><div lang="en-GB" class="U7wOwg _4yVEVg WYxUJw _L161A"><p class="jjH63Q q2bf_g OB1L_g _2gTdLQ YfBsjA" style="font-family: YAGLszSchGc_0, auto; --_mCPDQ: 46.6667px; color: rgb(151, 156, 124); line-height: 65px; letter-spacing: 0em; --j803BQ: 0; text-transform: none; --IW2fEA: 0px; --FaqN6Q: none; list-style-type: none;"><span class="aJVfog" style="font-size: 1em; font-weight: 700; font-style: normal; color: rgb(151, 156, 124); font-kerning: normal; text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial;">دعـوتكــم لحضــــور كتـب كتــــاب</span><span class="aJVfog _8wABsA" style="font-size: 1em; font-weight: 700; font-style: normal; color: rgb(151, 156, 124); font-kerning: normal; text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial;"> </span></p></div></div></div></div></div></div><div id="LBnsW4YLBsnryPmt" class="DF_utQ _0xkaeQ" style="width: 126.019px; height: 48.5528px; transform: translate(577.507px, 381.102px);"><div class="aF9o6Q _0yZ6Qg" style="writing-mode: horizontal-tb; width: 231.172px; height: 89.0667px; transform: scale(0.545128, 0.545128); transform-origin: 0px 0px;"><div style="transform: translate(0px, -3.46667px);"><div class="pwmASw"><div><div lang="en-GB" class="U7wOwg _4yVEVg WYxUJw _L161A"><p class="jjH63Q q2bf_g OB1L_g _2gTdLQ YfBsjA" style="font-family: YAEWgjWFb1M_0, auto; --_mCPDQ: 34.6667px; color: rgb(100, 106, 69); line-height: 48px; letter-spacing: 0em; --j803BQ: 0; text-transform: none; --IW2fEA: 0px; --FaqN6Q: none; list-style-type: none;"><span class="aJVfog" style="font-size: 1em; font-weight: 700; font-style: normal; color: rgb(100, 106, 69); font-kerning: normal; text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial;">عائـــلة</span><span class="aJVfog _8wABsA" style="font-size: 1em; font-weight: 700; font-style: normal; color: rgb(100, 106, 69); font-kerning: normal; text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial;">   </span><span class="aJVfog" style="font-size: 1em; font-weight: 700; font-style: normal; color: rgb(100, 106, 69); font-kerning: normal; text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial;">ستـاذ</span></p><p class="jjH63Q q2bf_g OB1L_g _2gTdLQ" style="font-family: YAEWgjWFb1M_0, auto; --_mCPDQ: 34.6667px; color: rgb(100, 106, 69); line-height: 48px; letter-spacing: 0em; --j803BQ: 0; text-transform: none; --IW2fEA: 0px; --FaqN6Q: none; list-style-type: none;"><span class="aJVfog _8wABsA" style="font-size: 1em; font-weight: 700; font-style: normal; color: rgb(100, 106, 69); font-kerning: normal; text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial;"> </span><span class="aJVfog" style="font-size: 1em; font-weight: 700; font-style: normal; color: rgb(100, 106, 69); font-kerning: normal; text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial;">سعيـــد فـتــــوح</span><span class="aJVfog _8wABsA" style="font-size: 1em; font-weight: 700; font-style: normal; color: rgb(100, 106, 69); font-kerning: normal; text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial;"> </span></p></div></div></div></div></div></div><div id="LB67zd8vbJ8dZ2tq" class="DF_utQ _0xkaeQ" style="width: 17.5123px; height: 24.549px; transform: translate(626.102px, 380.829px);"><div class="aF9o6Q _0yZ6Qg" style="writing-mode: horizontal-tb; width: 32.125px; height: 45.0333px; transform: scale(0.545128, 0.545128); transform-origin: 0px 0px;"><div style="transform: translate(0px, -3.73333px);"><div class="pwmASw"><div><div lang="en-GB" class="U7wOwg _4yVEVg WYxUJw _L161A"><p class="jjH63Q q2bf_g OB1L_g _2gTdLQ YfBsjA" style="font-family: YAGLszSchGc_0, auto; --_mCPDQ: 37.3333px; color: rgb(100, 106, 69); line-height: 52px; letter-spacing: 0em; --j803BQ: 0; text-transform: none; --IW2fEA: 0px; --FaqN6Q: none; list-style-type: none;"><span class="aJVfog" style="font-size: 1em; font-weight: 700; font-style: normal; color: rgb(100, 106, 69); font-kerning: normal; text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial;">الأ</span></p></div></div></div></div></div></div><div id="LBPb3lHYRfh8X3k8" class="DF_utQ _0xkaeQ" style="width: 566.957px; height: 443.108px; transform: translate(436.521px, 23.4569px);"><div class="Zp7NQw"><div class="a26Xuw"><div class="PcHy7w"><div class="uk_25A Ty61NA"><div class="H5qArQ"><div class="Izwocg" style="width: 566.957px; height: 566.957px; transform: translate(1.13687e-13px, -21.7649px) rotate(0deg);"><img class="_7_i_XA" draggable="false" src="images/p2-707ba620c5c0.png"></div></div></div></div></div><div style="position: absolute; top: 0px; left: 0px; transform-origin: 0px 0px; height: 443.108px; width: 566.957px; pointer-events: none; transform: scale(1);"></div></div></div><div id="LBlJHgSTVlJ5YT1g" class="DF_utQ _0xkaeQ" style="width: 526.009px; height: 657.511px; transform: translate(452.979px, 843.032px);"><div class="Zp7NQw"><div class="a26Xuw"><div class="PcHy7w"><div class="uk_25A Ty61NA"><div class="H5qArQ"><div class="Izwocg" style="width: 535.071px; height: 668.839px; transform: translate(-4.5312px, -11.328px) rotate(0deg);"><img class="_7_i_XA" draggable="false" src="images/p2-8a5c39f19783.png"></div></div></div></div></div><div style="position: absolute; top: 0px; left: 0px; transform-origin: 0px 0px; height: 657.511px; width: 526.009px; pointer-events: none; transform: scale(1);"></div></div></div><div id="LBgRW1N9R4w6LcPl" class="DF_utQ _0xkaeQ" style="width: 188.047px; height: 61.4194px; transform: translate(813.078px, 937.368px) rotate(-90deg);"><div class="Zp7NQw"><div class="a26Xuw"><div class="PcHy7w"><div class="uk_25A Ty61NA" style="transform: scale(1, -1);"><div class="H5qArQ"><div class="Izwocg" style="width: 188.047px; height: 62.6823px; transform: translate(-8.52651e-14px, -0.631466px) rotate(0deg);"><img class="_7_i_XA" draggable="false" src="images/p2-9a7ae86227e8.png"></div></div></div></div></div><div style="position: absolute; top: 0px; left: 0px; transform-origin: 0px 0px; height: 61.4194px; width: 188.047px; pointer-events: none; transform: scale(1);"></div></div></div><div id="LB5Pz15hvz5J3Kl4" class="DF_utQ _0xkaeQ" style="width: 113.198px; height: 30.1345px; transform: translate(660.252px, 922.553px);"><div style="position: absolute; top: 0px; left: 0px; transform-origin: 0px 0px; height: 30.1345px; width: 113.198px; transform: scale(1);"><div class="hWv4NA" style="width: 113.198px; height: 30.1345px; left: 0px; top: 0px;"><div class="bFnJ2A" style="clip-path: path(&quot;M 113.504 0 L 848.141 0 C 878.244 0 907.114 11.9584 928.4 33.2445 C 949.686 54.5307 961.645 83.4008 961.645 113.504 L 961.645 142.496 C 961.645 172.599 949.686 201.469 928.4 222.755 C 907.114 244.042 878.244 256 848.141 256 L 113.504 256 C 83.4008 256 54.5307 244.042 33.2445 222.755 C 11.9584 201.469 0 172.599 0 142.496 L 0 113.504 C 0 83.4008 11.9584 54.5307 33.2445 33.2445 C 54.5307 11.9584 83.4008 0 113.504 0 Z&quot;); background: rgb(100, 106, 73); width: 961.645px; height: 256px; transform: scale(0.117713, 0.117713); transform-origin: 0px 0px;"></div></div></div></div><div id="LBVdM2kFLr4fbDpv" class="DF_utQ _0xkaeQ" style="width: 170.356px; height: 21.5485px; transform: translate(630.648px, 874.054px);"><div class="aF9o6Q _0yZ6Qg" style="writing-mode: horizontal-tb; width: 345.359px; height: 43.6849px; transform: scale(0.493273, 0.493271); transform-origin: 0px 0px;"><div style="transform: translate(0px, -3.65756px);"><div class="pwmASw"><div><div lang="en-GB" class="U7wOwg _4yVEVg WYxUJw _L161A"><p class="jjH63Q q2bf_g OB1L_g _2gTdLQ YfBsjA" style="font-family: YAFdJjTk5UU_0, auto; --_mCPDQ: 36.5756px; color: rgb(151, 156, 124); line-height: 51px; letter-spacing: 0em; --j803BQ: 0; text-transform: none; --IW2fEA: 0px; --FaqN6Q: none; list-style-type: none;"><span class="aJVfog" style="font-size: 1em; font-weight: 400; font-style: normal; color: rgb(151, 156, 124); font-kerning: normal; text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial;">المسجد الجامع بمدينتي</span><span class="aJVfog _8wABsA" style="font-size: 1em; font-weight: 400; font-style: normal; color: rgb(151, 156, 124); font-kerning: normal; text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial;"> </span></p></div></div></div></div></div></div><div id="LB6XszrCNr50psXV" class="DF_utQ _0xkaeQ" style="width: 45.5739px; height: 21.5485px; transform: translate(688px, 924.729px);"><div class="aF9o6Q _0yZ6Qg" style="writing-mode: horizontal-tb; width: 92.3906px; height: 43.6849px; transform: scale(0.493274, 0.493271); transform-origin: 0px 0px;"><div style="transform: translate(0px, -3.65756px);"><div class="pwmASw"><div><div lang="en-GB" class="U7wOwg _4yVEVg WYxUJw _L161A"><p class="jjH63Q q2bf_g OB1L_g _2gTdLQ YfBsjA" style="font-family: YAFdJjbTu24_1, auto; --_mCPDQ: 36.5756px; color: rgb(250, 242, 231); line-height: 51px; letter-spacing: 0em; --j803BQ: 0; text-transform: none; --IW2fEA: 0px; --FaqN6Q: none; list-style-type: none;"><a href="https://maps.app.goo.gl/3UGqXVba54NGwL457?g_st=ic" target="_blank" draggable="false" rel="noopener nofollow" class="aJVfog" style="font-size: 1em; font-weight: 400; font-style: normal; color: rgb(250, 242, 231); font-kerning: normal; text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial;">الموقع</a></p></div></div></div></div></div></div><div id="LBs3tmt24QvMlfLr" class="DF_utQ _0xkaeQ" style="width: 14.1701px; height: 20.7364px; transform: translate(740.607px, 927.252px);"><div class="Zp7NQw"><div class="a26Xuw"><div class="PcHy7w"><div class="uk_25A Ty61NA"><div class="H5qArQ"><div class="Izwocg" style="width: 14.1701px; height: 20.7364px; transform: translate(-2.66454e-15px, -1.77636e-15px) rotate(0deg);"><img class="dMHlHA" draggable="false" src="images/p2-4dbdc17e-820.svg"></div></div></div></div></div><div style="position: absolute; top: 0px; left: 0px; transform-origin: 0px 0px; height: 20.7364px; width: 14.1701px; pointer-events: none; transform: scale(1);"></div></div></div><div id="LBx5zNk06YpbSCH9" class="DF_utQ _0xkaeQ" style="width: 230.823px; height: 74.2507px; transform: translate(415.353px, 794.017px) rotate(-90deg);"><div class="Zp7NQw"><div class="a26Xuw"><div class="PcHy7w"><div class="uk_25A Ty61NA" style="transform: scale(1, -1);"><div class="H5qArQ"><div class="Izwocg" style="width: 379.905px; height: 126.635px; transform: translate(-68.6235px, -52.3843px) rotate(0deg);"><img class="_7_i_XA" draggable="false" src="images/p2-f400b1627426.png"></div></div></div></div></div><div style="position: absolute; top: 0px; left: 0px; transform-origin: 0px 0px; height: 74.2507px; width: 230.823px; pointer-events: none; transform: scale(1);"></div></div></div></div></div></div><div class="QhExXw pKfnlA" style="width: 1440px; height: 1524px; margin: 0px;"></div></div></div></div></section>
+    </div></div>
+  </main>
 </div>
-<canvas id="sparks" aria-hidden="true"></canvas>
-
 <script>
-const $=s=>document.querySelector(s),root=document.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-let timers=[],io;
-const later=(f,ms)=>timers.push(setTimeout(f,calm?Math.min(ms,500):ms));
+  const root = document.documentElement, env = document.querySelector('.envelope');
+  const v1 = document.getElementById('view1'), v2 = document.getElementById('view2');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const T = reduce ? { open: 0, fade: 50 } : { open: 1000, fade: 1250 };
+  const fit = () => v2.style.setProperty('--k', v2.clientWidth / 1440 || 1);
+  addEventListener('resize', fit);
+  let busy = false, run = 0;                   // run: newer hand-offs cancel older timers
+  const later = (ms, fn) => { const id = ++run; setTimeout(() => id === run && fn(), ms); };
+  const float = () => { v1.style.setProperty('--top', -scrollY + 'px'); v1.classList.add('floating'); };
 
-function reveal(){
-  io=new IntersectionObserver(es=>{let i=0;es.forEach(e=>{if(e.isIntersecting){e.target.style.transitionDelay=(i++*.16)+'s';e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
-  document.querySelectorAll('.rise').forEach(e=>io.observe(e));
-}
-function openDoors(){
-  if(root.classList.contains('open'))return;
-  root.classList.add('open');
-  if(!calm)later(sparks,850);
-  later(reveal,1900);
-  later(()=>{root.classList.add('done');document.body.classList.remove('locked');$('#inside').inert=false},3250);
-}
-function closeDoors(){
-  timers.forEach(clearTimeout);timers=[];io&&io.disconnect();
-  scrollTo({top:0,behavior:'instant'});
-  document.body.classList.add('locked');$('#inside').inert=true;
-  root.classList.remove('done');void $('#gate').offsetWidth;root.classList.remove('open');
-  document.querySelectorAll('.rise').forEach(e=>{e.classList.remove('in');e.style.transitionDelay=''});
-  $('#knock').focus({preventScroll:true});
-}
-$('#knock').onclick=openDoors;$('#again').onclick=closeDoors;
-
-function sparks(){
-  const c=$('#sparks'),x=c.getContext('2d'),d=Math.min(devicePixelRatio||1,2),W=c.width=innerWidth*d,H=c.height=innerHeight*d;
-  const col=['#ffe3b8','#efc48d','#c98b4e','#fff'];
-  const p=Array.from({length:90},()=>{const a=(Math.random()-.5)*2.4+(Math.random()<.5?0:Math.PI),v=(2+Math.random()*9)*d;
-    return{x:W/2,y:H*Math.random(),vx:Math.cos(a)*v,vy:Math.sin(a)*v*.5,r:(2+Math.random()*6)*d,t:Math.random()*6,s:(Math.random()-.5)*.14,c:col[Math.random()*4|0]}});
-  const t0=performance.now();
-  (function f(t){const k=Math.max(0,(t-t0)/2600);x.clearRect(0,0,W,H);if(k>=1)return;
-    for(const q of p){q.x+=q.vx;q.y+=q.vy;q.vx*=.982;q.vy=q.vy*.982+.035*d;q.t+=q.s;x.save();x.globalAlpha=1-k;x.translate(q.x,q.y);x.rotate(q.t);x.fillStyle=q.c;
-      x.fillRect(-q.r/2,-q.r/2,q.r,q.r);x.rotate(Math.PI/4);x.fillRect(-q.r/2,-q.r/2,q.r,q.r);x.restore()}
-    requestAnimationFrame(f)})(t0);
-}
-const when=Date.UTC(2027,0,30,14),ar=n=>n.toLocaleString('ar-EG'); // 4 pm Cairo
-function tick(){let s=Math.max(0,Math.floor((when-Date.now())/1000));const v={d:s/86400|0,h:s%86400/3600|0,m:s%3600/60|0,s:s%60};
-  document.querySelectorAll('[data-u]').forEach(e=>e.textContent=ar(v[e.dataset.u]))}
-tick();setInterval(tick,1000);
+  function showPage2(animate) {
+    if (!animate) { v2.style.display = 'block'; v2.removeAttribute('aria-hidden'); fit();
+                     root.classList.add('on-page2'); v1.style.display = 'none'; return; }
+    float();                                   // page 1 now hovers in place, out of the flow
+    v2.style.display = 'block'; v2.removeAttribute('aria-hidden'); fit();
+    scrollTo(0, 0);                            // page 2 starts at its top, before anything is visible
+    void v2.offsetWidth;                       // start the fade from the hidden state
+    root.classList.add('on-page2');
+    later(T.fade, () => { v1.style.display = 'none'; v1.classList.remove('floating'); busy = false; });
+  }
+  function openInvite() {
+    if (busy || root.classList.contains('on-page2')) return;
+    busy = true; env.classList.add('open');
+    history.pushState({ page: 2 }, '', '#page-2');
+    later(T.open, () => showPage2(true));
+  }
+  function backToEnvelope() {
+    v1.style.setProperty('--top', '0px'); v1.classList.add('floating'); v1.style.display = '';
+    void v1.offsetWidth;
+    root.classList.remove('on-page2'); v2.setAttribute('aria-hidden', 'true');
+    later(T.fade, () => {
+      v2.style.display = 'none'; v1.classList.remove('floating'); scrollTo(0, 0);
+      env.classList.remove('open'); busy = false;
+    });
+  }
+  env.addEventListener('click', openInvite);
+  env.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openInvite(); } });
+  addEventListener('popstate', () => location.hash === '#page-2' ? (env.classList.add('open'), showPage2(true)) : backToEnvelope());
+  if (location.hash === '#page-2') { env.classList.add('open'); showPage2(false); }
 </script>
 </body>
 </html>
