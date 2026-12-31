@@ -2,11 +2,14 @@
 <html lang="en-GB" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#889173">
 <title>روفيدة (Website)</title>
 <link rel="stylesheet" href="page2.css">
 <style>
-  html, body { margin: 0; padding: 0; background: #fff; }
+  /* The page's own green (average of the embossed background) under everything, so a taller phone
+     screen, a hidden address bar or overscroll never shows white */
+  html, body { margin: 0; padding: 0; background: #889173; }
   body { overflow-x: hidden; }
   .views { display: grid; width: 100%; container-type: inline-size; }
   .view { grid-area: 1 / 1; width: 100%; --u: calc(100cqw / 1440); --dx: 0px; --dy: 0px; }
@@ -14,7 +17,7 @@
      (page 1) or the card (page 2); on narrow or zoomed-in windows only the green sides are cropped. */
 
   /* ---------- Page 1: the design is 1440 x 812 and scales with the window width ---------- */
-  .stage { position: relative; width: 100%; height: 100vh; height: 100svh; overflow: hidden; background: #fff; }
+  .stage { position: relative; width: 100%; height: 100vh; height: 100dvh; overflow: hidden; background: #889173; }
   .design { position: absolute; left: var(--dx); top: var(--dy); width: calc(1440 * var(--u)); height: calc(812 * var(--u)); }
   .bg { position: absolute; inset: 0; }
   .bg img { position: absolute; display: block; }
